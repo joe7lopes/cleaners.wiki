@@ -1,5 +1,5 @@
-# Project setup
+## Project setup
 run `npm install`
 
-# Run the app
+## Run the app
 run `react-native run-ios`
