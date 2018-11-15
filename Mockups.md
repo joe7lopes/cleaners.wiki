@@ -5,6 +5,9 @@
 ## Search Screen
 [[https://github.com/joe7lopes/cleaners/blob/dev/mockups/search.png|alt=account]]
 
+## Search Filter Screen
+[[https://github.com/joe7lopes/cleaners/blob/dev/mockups/search_filters.png|alt=searh_filter]]
+
 ## Account Screen
 [[https://github.com/joe7lopes/cleaners/blob/master/mockups/Account.png|alt=account]]
 
