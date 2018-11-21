@@ -1,4 +1,10 @@
 ## Project setup
+# Requirements
+- Install node
+- Install yarn
+- Install watchman
+- npm install -g react-native-cli 
+
 ### Android
 ### IOS
 1. Download and Install XCode
